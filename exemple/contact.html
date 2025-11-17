@@ -1,0 +1,132 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Maison MD</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Section : en-tête du site avec le logo et le menu de navigation -->
+  <header class="site-header">
+    <div class="container">
+      <div class="branding">
+        <a href="index.html">Maison MD</a>
+        <span>Wedding planner attentive et créative</span>
+      </div>
+      <nav aria-label="Navigation principale">
+        <ul class="main-nav">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="accompagnement.html">Accompagnement</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- Fin de l'en-tête principale -->
+
+  <!-- Section : contenu principal de la page Contact -->
+  <main>
+    <div class="container">
+
+      <!-- Section : formulaire de contact principal -->
+      <section>
+        <h1>Contactez-moi</h1>
+        <p class="intro">Partagez votre projet de mariage. Je vous réponds sous 24 heures avec les prochaines étapes.</p>
+        <form action="#" method="post">
+          <div class="grid-2">
+            <div>
+              <label for="nom">Prénoms des futurs mariés</label>
+              <input type="text" id="nom" name="nom" required>
+            </div>
+            <div>
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div>
+              <label for="tel">Téléphone</label>
+              <input type="tel" id="tel" name="tel">
+            </div>
+            <div>
+              <label for="date">Date envisagée</label>
+              <input type="text" id="date" name="date" placeholder="mois / année">
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div>
+              <label for="lieu">Lieu envisagé</label>
+              <input type="text" id="lieu" name="lieu">
+            </div>
+            <div>
+              <label for="invites">Nombre d'invités estimé</label>
+              <input type="number" id="invites" name="invites">
+            </div>
+          </div>
+
+          <div>
+            <label for="budget">Budget indicatif</label>
+            <select id="budget" name="budget">
+              <option value="">Sélectionner</option>
+              <option value="moins-8000">Moins de 8 000 €</option>
+              <option value="8000-15000">Entre 8 000 € et 15 000 €</option>
+              <option value="plus-15000">Plus de 15 000 €</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="message">Votre message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Parlez-moi un peu de votre projet..."></textarea>
+          </div>
+
+          <div class="note-rgpd">
+            <p>Vos informations restent confidentielles et ne sont utilisées que pour répondre à votre demande.</p>
+          </div>
+
+          <div class="submit">
+            <button type="submit" class="btn primary">Envoyer</button>
+          </div>
+        </form>
+      </section>
+      <!-- Fin de la section formulaire -->
+
+      <!-- Section : coordonnées directes et réseaux sociaux -->
+      <section class="contact-infos" aria-label="Coordonnées directes">
+        <a href="mailto:contact@maisonmd.fr">contact@maisonmd.fr</a>
+        <a href="tel:+33612345678">06 12 34 56 78</a>
+        <div class="socials">
+          <a href="#">Instagram</a>
+          <a href="#">Pinterest</a>
+          <a href="#">Facebook</a>
+        </div>
+      </section>
+      <!-- Fin de la section coordonnées -->
+
+      <!-- Section : portrait pour humaniser le contact -->
+      <section class="planner-photo">
+        <img src="https://via.placeholder.com/100" alt="Portrait de Marie">
+        <p><strong>Marie · Wedding planner</strong><br>Hâte de créer avec vous une journée qui vous ressemble.</p>
+      </section>
+      <!-- Fin du portrait -->
+
+    </div>
+  </main>
+  <!-- Fin du contenu principal de la page Contact -->
+
+  <!-- Section : pied de page avec les coordonnées de contact -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Maison MD · Wedding Planner</p>
+      <p><a href="mailto:contact@maisonmd.fr">contact@maisonmd.fr</a> · <a href="tel:+33612345678">06 12 34 56 78</a></p>
+      <p>Suivez les coulisses sur Instagram et Pinterest @maisonmd</p>
+    </div>
+  </footer>
+  <!-- Fin du pied de page -->
+</body>
+</html>
