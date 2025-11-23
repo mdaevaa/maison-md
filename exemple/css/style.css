@@ -282,6 +282,9 @@ section {
 }
 
 /* Tableaux : comparatif simple pour la page services */
+.table-wrapper {
+  overflow-x: auto;
+}
 .table {
   width: 100%;
   border-collapse: collapse;

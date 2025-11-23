@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
@@ -85,25 +85,28 @@
       </section>
       <!-- Fin de la section de cartes services -->
 
-      <!-- Section : tableau comparatif -->
+      <!-- Section : tableau comparatif avec conteneur scrollable pour le mobile -->
       <section>
         <h2>Comparatif des formules</h2>
-        <table class="table">
-          <thead>
-            <tr>
-              <th>Service</th>
-              <th>Organisation complète</th>
-              <th>Coordination Jour J</th>
-              <th>Conseil à la carte</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>Recherche du lieu</td><td>Inclus</td><td>Brief sur vos choix</td><td>En option</td></tr>
-            <tr><td>Gestion du budget</td><td>Inclus</td><td>Relecture</td><td>En option</td></tr>
-            <tr><td>Coordination Jour J</td><td>Inclus</td><td>Inclus</td><td>Non</td></tr>
-            <tr><td>Tarif indicatif</td><td>Dès 5 000 €</td><td>Dès 1 500 €</td><td>Dès 90 € / h</td></tr>
-          </tbody>
-        </table>
+        <!-- Conteneur scrollable pour garder le tableau lisible sur mobile -->
+        <div class="table-wrapper" role="region" aria-label="Tableau comparatif des formules">
+          <table class="table">
+            <thead>
+              <tr>
+                <th>Service</th>
+                <th>Organisation complète</th>
+                <th>Coordination Jour J</th>
+                <th>Conseil à la carte</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Recherche du lieu</td><td>Inclus</td><td>Brief sur vos choix</td><td>En option</td></tr>
+              <tr><td>Gestion du budget</td><td>Inclus</td><td>Relecture</td><td>En option</td></tr>
+              <tr><td>Coordination Jour J</td><td>Inclus</td><td>Inclus</td><td>Non</td></tr>
+              <tr><td>Tarif indicatif</td><td>Dès 5 000 €</td><td>Dès 1 500 €</td><td>Dès 90 € / h</td></tr>
+            </tbody>
+          </table>
+        </div>
       </section>
       <!-- Fin de la section comparatif -->
 
@@ -128,8 +131,8 @@
   <!-- Section : pied de page avec les coordonnées de contact -->
   <footer class="site-footer">
     <div class="container">
-      <p>© 2025 Maison MD · Wedding Planner</p>
-      <p><a href="mailto:contact@maisonmd.fr">contact@maisonmd.fr</a> · <a href="tel:+33612345678">06 12 34 56 78</a></p>
+      <p>© 2025 Maison MD – Wedding Planner</p>
+      <p><a href="mailto:contact@maisonmd.fr">contact@maisonmd.fr</a> – <a href="tel:+33612345678">06 12 34 56 78</a></p>
       <p>Suivez les coulisses sur Instagram et Pinterest @maisonmd</p>
     </div>
   </footer>
